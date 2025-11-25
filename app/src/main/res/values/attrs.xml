@@ -1,0 +1,5 @@
+<resources>
+    <attr name="displayBackground" format="color|reference"/>
+    <attr name="buttonBackground" format="color|reference"/>
+    <attr name="buttonTextColor" format="color|reference"/>
+</resources>

@@ -1,9 +1,9 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Calculator" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Theme.Calculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorSurface">@color/bg_light</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="displayBackground">@color/display_light</item>
+        <item name="buttonBackground">@color/button_light</item>
+        <item name="buttonTextColor">@color/button_text_light</item>
     </style>
-
-    <style name="Theme.Calculator" parent="Base.Theme.Calculator" />
 </resources>
